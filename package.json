@@ -1,0 +1,16 @@
+{
+  "name": "demo-app",
+  "version": "1.0.0",
+  "description": "Simple Express API that uses demo-utils validators",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/index.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "demo-utils": "file:../demo-utils"
+  },
+  "keywords": [],
+  "license": "MIT"
+}
