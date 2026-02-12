@@ -8,8 +8,11 @@
     "test": "node test/index.test.js"
   },
   "dependencies": {
+    "cors": "^2.8.6",
+    "demo-utils": "file:../demo-utils",
+    "dotenv": "^17.2.4",
     "express": "^4.21.0",
-    "demo-utils": "file:../demo-utils"
+    "morgan": "^1.10.1"
   },
   "keywords": [],
   "license": "MIT"

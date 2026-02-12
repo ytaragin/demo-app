@@ -12,8 +12,7 @@ app.post("/register", (req, res) => {
     return res.status(400).json({ error: emailResult.error });
   }
 
-  // BUG: still using the old single-argument API
-  const ageResult = validateAge(age);
+  const ageResult = validateAge(age, { min: 0, max: 150 });
   if (!ageResult.valid) {
     return res.status(400).json({ error: ageResult.error });
   }
