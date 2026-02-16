@@ -12,7 +12,7 @@ app.post("/register", (req, res) => {
     return res.status(400).json({ error: emailResult.error });
   }
 
-  const ageResult = validateAge(age, { min: 0, max: 150 });
+  const ageResult = validateAge(age);
   if (!ageResult.valid) {
     return res.status(400).json({ error: ageResult.error });
   }
